@@ -1,0 +1,22 @@
+# Node
+node_modules/
+
+# Environment / secrets — NEVER commit
+.env
+.env.local
+
+# Playwright output
+test-results/
+playwright-report/
+reports/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IntelliJ (keep runConfigurations.xml, ignore everything else)
+.idea/*
+!.idea/runConfigurations.xml
+
+# Logs
+*.log

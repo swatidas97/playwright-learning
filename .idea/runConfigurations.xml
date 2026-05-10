@@ -1,0 +1,64 @@
+<component name="ProjectRunConfigurationManager">
+
+  <!-- Run: All Tests -->
+  <configuration default="false" name="All Tests" type="NodeJSConfigurationType" factoryName="Node.js">
+    <node-parameters value="--experimental-vm-modules" />
+    <script-parameters value="test" />
+    <envs>
+      <env name="BASE_URL" value="https://virexforce.com/v1/" />
+    </envs>
+    <working_directory value="$PROJECT_DIR$" />
+    <Node_interpreter value="project" />
+    <method v="2" />
+  </configuration>
+
+  <!-- Run: Order Tests only -->
+  <configuration default="false" name="Order Flow Tests" type="NodeJSConfigurationType" factoryName="Node.js">
+    <node-parameters value="--experimental-vm-modules" />
+    <script-parameters value="test tests/order.spec.js --headed" />
+    <envs>
+      <env name="BASE_URL" value="https://virexforce.com/v1/" />
+    </envs>
+    <working_directory value="$PROJECT_DIR$" />
+    <Node_interpreter value="project" />
+    <method v="2" />
+  </configuration>
+
+  <!-- Run: UI Checks only -->
+  <configuration default="false" name="UI Checks" type="NodeJSConfigurationType" factoryName="Node.js">
+    <node-parameters value="--experimental-vm-modules" />
+    <script-parameters value="test tests/ui.spec.js --headed" />
+    <envs>
+      <env name="BASE_URL" value="https://virexforce.com/v1/" />
+    </envs>
+    <working_directory value="$PROJECT_DIR$" />
+    <Node_interpreter value="project" />
+    <method v="2" />
+  </configuration>
+
+  <!-- Run: Smoke only -->
+  <configuration default="false" name="Smoke Tests" type="NodeJSConfigurationType" factoryName="Node.js">
+    <node-parameters value="--experimental-vm-modules" />
+    <script-parameters value="test --grep @smoke" />
+    <envs>
+      <env name="BASE_URL" value="https://virexforce.com/v1/" />
+    </envs>
+    <working_directory value="$PROJECT_DIR$" />
+    <Node_interpreter value="project" />
+    <method v="2" />
+  </configuration>
+
+  <!-- Debug: single file with PWDEBUG -->
+  <configuration default="false" name="Debug Current Test" type="NodeJSConfigurationType" factoryName="Node.js">
+    <node-parameters value="--experimental-vm-modules" />
+    <script-parameters value="test --debug" />
+    <envs>
+      <env name="PWDEBUG" value="1" />
+      <env name="BASE_URL" value="https://virexforce.com/v1/" />
+    </envs>
+    <working_directory value="$PROJECT_DIR$" />
+    <Node_interpreter value="project" />
+    <method v="2" />
+  </configuration>
+
+</component>

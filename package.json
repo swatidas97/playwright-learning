@@ -1,0 +1,25 @@
+{
+  "name": "regression-checklist-tracker",
+  "version": "1.0.0",
+  "description": "Regression checklist tracker for virexforce.com/v1/ — UI + order flow tests",
+  "type": "module",
+  "scripts": {
+    "test":            "playwright test",
+    "test:headed":     "playwright test --headed",
+    "test:ui":         "playwright test --ui",
+    "test:debug":      "playwright test --debug",
+    "test:report":     "playwright show-report",
+    "test:smoke":      "playwright test --grep @smoke",
+    "test:regression": "playwright test --grep @regression",
+    "test:order":      "playwright test tests/order.spec.js",
+    "test:ui-check":   "playwright test tests/ui.spec.js"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.44.0",
+    "@types/node": "^20.0.0",
+    "dotenv": "^16.4.5"
+  },
+  "keywords": ["playwright", "regression", "QA", "automation", "e2e"],
+  "author": "SDET",
+  "license": "MIT"
+}
